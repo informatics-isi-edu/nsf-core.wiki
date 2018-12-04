@@ -53,6 +53,6 @@ You’ll receive an email notification that your membership is pending.
 
 Note that the "About" tab of the group's page should include a description of what you may access.
 
-**If you have any problems or questions, please email us at**
+**If you have any problems or questions, please email us at the Consortium mailing list: usc3dcore@isi.edu.** If you are not a member of the consortium, you will not be granted access. If you _are_ a member of the consortium but are not in the list, please send email to cristina@isi.edu.
 
 
